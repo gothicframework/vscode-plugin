@@ -22,7 +22,7 @@ export async function applyRecommendedSettings() {
     await config.update('files.exclude', {
         ...filesExclude,
         '**/*_templ.go': true,
-        '**/topic_gen.go': true
+        '**/*_gen.go': true
     }, vscode.ConfigurationTarget.Workspace);
 
     // 4. search.exclude
@@ -30,7 +30,7 @@ export async function applyRecommendedSettings() {
     await config.update('search.exclude', {
         ...searchExclude,
         '**/*_templ.go': true,
-        '**/topic_gen.go': true
+        '**/*_gen.go': true
     }, vscode.ConfigurationTarget.Workspace);
 
     vscode.window.showInformationMessage('Gothic Framework: Recommended settings applied successfully.');

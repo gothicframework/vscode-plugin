@@ -12,8 +12,8 @@ export async function removeGeneratedFileExclusions() {
         delete newFilesExclude['**/*_templ.go'];
         filesExcludeChanged = true;
     }
-    if (newFilesExclude['**/topic_gen.go']) {
-        delete newFilesExclude['**/topic_gen.go'];
+    if (newFilesExclude['**/*_gen.go']) {
+        delete newFilesExclude['**/*_gen.go'];
         filesExcludeChanged = true;
     }
     
@@ -30,8 +30,8 @@ export async function removeGeneratedFileExclusions() {
         delete newSearchExclude['**/*_templ.go'];
         searchExcludeChanged = true;
     }
-    if (newSearchExclude['**/topic_gen.go']) {
-        delete newSearchExclude['**/topic_gen.go'];
+    if (newSearchExclude['**/*_gen.go']) {
+        delete newSearchExclude['**/*_gen.go'];
         searchExcludeChanged = true;
     }
 

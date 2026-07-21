@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- Hide the generated root `gothic_embed_gen.go` (from the EMBEDDED static-files mode). The generated-file exclusion now matches `**/*_gen.go`, so it also covers `routes_gen.go` and `topic_gen.go` in one rule.
+
 All notable changes to the **Gothic Framework** extension will be documented in this file.
 
 ## [0.2.0] - 2026-07-12
